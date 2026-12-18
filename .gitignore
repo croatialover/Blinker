@@ -17,3 +17,5 @@ profile_*/
 debug/*.sql
 debug/*.json
 .env
+
+*.db
